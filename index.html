@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zac McAnally — I Scale Brands.</title>
+
+    <meta name="description"
+        content="Zac McAnally — Gold Coast entrepreneur. Founder of Veblen Group, EverSense.ai, BusinessAutomations.ai, TalentPort, and Business News Australia." />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Zac McAnally — I Scale Brands." />
+    <meta property="og:description"
+        content="Founder. Operator. Scale Engine. Six companies built across digital marketing, AI, media, and talent." />
+    <meta property="og:url" content="https://YOURDOMAIN.com" />
+    <meta property="og:image" content="https://YOURDOMAIN.com/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Zac McAnally — I Scale Brands." />
+    <meta name="twitter:description" content="Founder. Operator. Scale Engine." />
+    <meta name="twitter:image" content="https://YOURDOMAIN.com/og-image.jpg" />
+
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-XXXXXXX');</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="image" href="/portrait_top.jpg" fetchpriority="high" />
+
+    <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+      }
+    }
+    </script>
+    <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body>
+
+    <!-- WAVE BACKGROUND CANVAS -->
+    <canvas id="waveCanvas"
+        style="position:fixed;top:0;left:0;width:100%;height:100%;z-index:1;pointer-events:none;opacity:0.25;"></canvas>
+
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+
+    <!-- NAV -->
+    <nav>
+        <div class="nav-logo">
+            <a href="/" class="logo">ZAC<br>McAnally</a>
+        </div>
+        <div class="nav-right">
+            <a href="#booking" class="nav-book-btn" id="navBookBtn">Book a Call</a>
+            <button class="nav-menu-btn" id="menuBtn">Menu</button>
+        </div>
+    </nav>
+
+    <!-- FULL SCREEN MENU OVERLAY -->
+    <div class="nav-overlay" id="navOverlay">
+        <div class="overlay-top">
+            <a href="/" class="logo overlay-logo">ZAC<br>McAnally</a>
+            <div class="overlay-top-right">
+                <a href="#booking" class="nav-book-btn">Book a Call</a>
+                <button class="overlay-close" id="overlayClose">✕</button>
+            </div>
+        </div>
+        <div class="overlay-body">
+            <div class="overlay-images">
+                <div class="overlay-img-item">
+                    <img src="/menu-img-1.png" alt="Photo 1" loading="lazy"
+                        onerror="this.parentElement.classList.add('placeholder')" />
+                </div>
+                <div class="overlay-img-item">
+                    <img src="/menu-img-2.png" alt="Photo 2" loading="lazy"
+                        onerror="this.parentElement.classList.add('placeholder')" />
+                </div>
+                <div class="overlay-img-item">
+                    <img src="/menu-img-3.png" alt="Photo 3" loading="lazy"
+                        onerror="this.parentElement.classList.add('placeholder')" />
+                </div>
+                <div class="overlay-img-item">
+                    <img src="/menu-img-4.png" alt="Photo 4" loading="lazy"
+                        onerror="this.parentElement.classList.add('placeholder')" />
+                </div>
+            </div>
+            <div class="overlay-links">
+                <a href="/">Home</a>
+                <a href="#about">About</a>
+                <a href="#work">Portfolio</a>
+                <a href="#booking" id="overlayBookBtn">Book a Call</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+        <div class="overlay-bottom">
+            <a href="mailto:zac@veblengroup.com.au" class="overlay-enquiry">Business Enquiries</a>
+            <div class="overlay-socials">
+                <a href="https://linkedin.com/in/zacmcanally" target="_blank">LinkedIn</a>
+                <a href="https://instagram.com/zacmcanally" target="_blank">Instagram</a>
+                <a href="https://facebook.com/zacmcanally" target="_blank">Facebook</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- BOOKING OVERLAY -->
+    <div class="upcoming-overlay" id="upcomingOverlay">
+        <div class="upcoming-overlay-top">
+            <div>
+                <p class="upcoming-overlay-label">Book a Strategy Call</p>
+                <a href="/" class="logo" style="color:#C8102E; text-transform:none;">ZAC<br>McAnally</a>
+            </div>
+            <button class="upcoming-overlay-close" id="upcomingClose">✕</button>
+        </div>
+        <div class="upcoming" id="booking">
+            <div class="upcoming-header">
+                <div class="upcoming-title">
+                    <h2 class="upcoming-h2">Book a</h2>
+                    <h2 class="upcoming-h2 outline">Strategy Call</h2>
+                </div>
+                <div class="upcoming-meta">
+                    <p class="upcoming-meta-label">Ready to scale your brand?<br>Select a time — all bookings flow
+                        directly into Zac's calendar and CRM.</p>
+                    <div class="upcoming-stats">
+                        <div class="upcoming-stat">
+                            <span class="stat-label">Response</span>
+                            <span class="stat-value">24<sup>h</sup></span>
+                        </div>
+                        <div class="upcoming-stat">
+                            <span class="stat-value">30</span>
+                            <span class="stat-label">Min Call</span>
+                        </div>
+                    </div>
+                    <div class="upcoming-actions">
+                        <a href="mailto:zac@veblengroup.com.au" class="upcoming-btn">Email Direct ↗</a>
+                        <a href="https://veblengroup.com.au" target="_blank" class="upcoming-btn">Veblen Group ↗</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hubspot-booking-wrap">
+                <div class="hubspot-booking-placeholder">
+                    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="40" height="40">
+                        <circle cx="24" cy="24" r="22" stroke="#C9A84C" stroke-width="1.5" opacity="0.4" />
+                        <rect x="14" y="18" width="20" height="16" rx="2" stroke="#C9A84C" stroke-width="1.5" />
+                        <path d="M14 23h20" stroke="#C9A84C" stroke-width="1.5" />
+                        <path d="M19 14v4M29 14v4" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" />
+                    </svg>
+                    <p class="hubspot-placeholder-title">HubSpot Booking</p>
+                    <p class="hubspot-placeholder-sub">Gab to configure HubSpot meeting link — paste embed code here</p>
+                    <a href="mailto:zac@veblengroup.com.au" class="hubspot-email-fallback">
+                        Or email Zac directly ↗
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BIO SECTION -->
+    <section class="bio" id="about">
+        <div class="bio-sticky">
+            <div class="bio-marquee-row">
+                <div class="bio-marquee-track">
+                    <span>I scale brands &nbsp;—&nbsp; That's what I do &nbsp;—&nbsp; </span>
+                    <span>I scale brands &nbsp;—&nbsp; That's what I do &nbsp;—&nbsp; </span>
+                    <span>I scale brands &nbsp;—&nbsp; That's what I do &nbsp;—&nbsp; </span>
+                </div>
+            </div>
+            <div class="bio-marquee-row bio-marquee-row--bottom">
+                <div class="bio-marquee-track reverse">
+                    <span>Founder &nbsp;—&nbsp; Operator &nbsp;—&nbsp; Scale Engine &nbsp;—&nbsp; </span>
+                    <span>Founder &nbsp;—&nbsp; Operator &nbsp;—&nbsp; Scale Engine &nbsp;—&nbsp; </span>
+                    <span>Founder &nbsp;—&nbsp; Operator &nbsp;—&nbsp; Scale Engine &nbsp;—&nbsp; </span>
+                </div>
+            </div>
+            <div class="bio-label-wrap" id="bioLabel">
+                <span class="bio-monogram">ZM</span>
+                <span class="bio-label-text">Message from Zac</span>
+            </div>
+            <div class="bio-signature" id="bioSignature">
+                <img src="/signature.png" alt="Zac McAnally Signature" />
+            </div>
+        </div>
+    </section>
+
+    <!-- BIO STATEMENT -->
+    <section class="bio-statement">
+        <div class="bio-badge-center">
+            <div class="bio-badge-icon">
+                <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="30" cy="30" r="28" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" />
+                    <path
+                        d="M20 30 C20 20, 30 15, 30 15 C30 15, 40 20, 40 30 C40 38, 30 44, 30 44 C30 44, 20 38, 20 30Z"
+                        stroke="rgba(255,255,255,0.5)" stroke-width="1.2" fill="none" />
+                    <circle cx="30" cy="30" r="4" fill="rgba(255,255,255,0.4)" />
+                </svg>
+            </div>
+            <p class="bio-badge-label">Founder — Veblen Group</p>
+        </div>
+        <div class="bio-reveal-text">
+            <div class="bio-reveal-line"><span class="highlight">I don't</span><span class="normal"> consult.</span>
+            </div>
+            <div class="bio-reveal-line"><span class="highlight">I build.</span></div>
+            <div class="bio-reveal-line"><span class="normal">Every business I touch</span></div>
+            <div class="bio-reveal-line"><span class="normal">gets a </span><span class="highlight">system</span><span
+                    class="normal"> that scales.</span></div>
+            <div class="bio-reveal-line"><span class="normal">Not a strategy deck.</span></div>
+            <div class="bio-reveal-line"><span class="normal">A </span><span class="highlight">machine</span><span
+                    class="normal"> — engineered,</span></div>
+            <div class="bio-reveal-line"><span class="normal">tested, and running.</span></div>
+        </div>
+    </section>
+
+    <!-- HORIZONTAL PHOTO SCROLL -->
+    <section class="photo-scroll" id="gallery">
+        <div class="photo-scroll-track" id="photoTrack">
+
+            <div class="ps-item ps-item--large ps-item--mid">
+                <div class="ps-img-wrap">
+                    <img src="/scroll-img-1.png" alt="Sydney, 2024" loading="lazy"
+                        onerror="this.parentElement.classList.add('ph')" />
+                </div>
+                <div class="ps-caption"><span class="ps-loc">Modern Entrepreneur</span><span class="ps-yr">2024</span>
+                </div>
+            </div>
+
+            <div class="ps-item ps-item--small ps-item--high">
+                <div class="ps-img-wrap">
+                    <img src="/scroll-img-2.png" alt="Melbourne, 2024" loading="lazy"
+                        onerror="this.parentElement.classList.add('ph')" />
+                </div>
+                <div class="ps-caption"><span class="ps-loc">Global Operator</span><span class="ps-yr">2024</span></div>
+            </div>
+
+            <div class="ps-quote ps-quote--mid">
+                <blockquote>"The brands that win aren't the loudest — they're the most engineered."</blockquote>
+                <div class="ps-quote-sig"><img src="/signature.png" alt="Signature"
+                        onerror="this.style.display='none'" /></div>
+            </div>
+
+            <div class="ps-item ps-item--medium ps-item--low">
+                <div class="ps-img-wrap">
+                    <img src="/scroll-img-3.png" alt="Brisbane, 2023" loading="lazy"
+                        onerror="this.parentElement.classList.add('ph')" />
+                </div>
+                <div class="ps-caption"><span class="ps-loc">DJ Era Transition</span><span class="ps-yr">2023</span>
+                </div>
+            </div>
+
+            <div class="ps-item ps-item--small ps-item--high">
+                <div class="ps-img-wrap">
+                    <img src="/scroll-img-4.png" alt="Gold Coast, 2024" loading="lazy"
+                        onerror="this.parentElement.classList.add('ph')" />
+                </div>
+                <div class="ps-caption"><span class="ps-loc">Downhill MTB</span><span class="ps-yr">2024</span></div>
+            </div>
+
+            <div class="ps-item ps-item--large ps-item--mid">
+                <div class="ps-img-wrap">
+                    <img src="/scroll-img-5.png" alt="Perth, 2023" loading="lazy"
+                        onerror="this.parentElement.classList.add('ph')" />
+                </div>
+                <div class="ps-caption"><span class="ps-loc">Media + Talent Networks</span><span
+                        class="ps-yr">2023</span></div>
+            </div>
+
+            <div class="ps-quote ps-quote--low">
+                <blockquote>"Since day one, I've only ever built things that scale."</blockquote>
+                <div class="ps-quote-sig"><img src="/signature.png" alt="Signature"
+                        onerror="this.style.display='none'" /></div>
+            </div>
+
+            <div class="ps-item ps-item--medium ps-item--low">
+                <div class="ps-img-wrap">
+                    <img src="/scroll-img-6.png" alt="Auckland, 2022" loading="lazy"
+                        onerror="this.parentElement.classList.add('ph')" />
+                </div>
+                <div class="ps-caption"><span class="ps-loc">Scaling Businesses</span><span class="ps-yr">2022</span>
+                </div>
+            </div>
+
+            <div class="ps-item ps-item--small ps-item--high">
+                <div class="ps-img-wrap">
+                    <img src="/scroll-img-7.png" alt="Location, 2024" loading="lazy"
+                        onerror="this.parentElement.classList.add('ph')" />
+                </div>
+                <div class="ps-caption"><span class="ps-loc">Gold Coast Lifestyle</span><span class="ps-yr">2024</span>
+                </div>
+            </div>
+
+            <div class="ps-item ps-item--large ps-item--mid">
+                <div class="ps-img-wrap">
+                    <img src="/scroll-img-8.png" alt="Location, 2024" loading="lazy"
+                        onerror="this.parentElement.classList.add('ph')" />
+                </div>
+                <div class="ps-caption"><span class="ps-loc">Digital Marketing Operator</span><span
+                        class="ps-yr">2024</span></div>
+            </div>
+
+            <div class="ps-quote ps-quote--mid">
+                <blockquote>"Every system I build is engineered to outlast the trend."</blockquote>
+                <div class="ps-quote-sig"><img src="/signature.png" alt="Signature"
+                        onerror="this.style.display='none'" /></div>
+            </div>
+
+            <div class="ps-item ps-item--medium ps-item--high">
+                <div class="ps-img-wrap">
+                    <img src="/scroll-img-9.png" alt="Location, 2023" loading="lazy"
+                        onerror="this.parentElement.classList.add('ph')" />
+                </div>
+                <div class="ps-caption"><span class="ps-loc">Cross-Border Operations</span><span
+                        class="ps-yr">2023</span></div>
+            </div>
+
+            <div class="ps-item ps-item--small ps-item--low">
+                <div class="ps-img-wrap">
+                    <img src="/scroll-img-10.png" alt="Location, 2023" loading="lazy"
+                        onerror="this.parentElement.classList.add('ph')" />
+                </div>
+                <div class="ps-caption"><span class="ps-loc">Calm Strategist</span><span class="ps-yr">2023</span></div>
+            </div>
+
+        </div>
+        <div class="photo-scroll-hint" id="photoHint">
+            <span>drag to explore</span>
+            <svg viewBox="0 0 40 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 6h36M30 1l5 5-5 5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- BIO & MANIFESTO -->
+    <section class="onoff" id="bio">
+        <div class="onoff-img onoff-img--left">
+            <img src="/bio-left.png" alt="Zac McAnally — Bio" loading="lazy"
+                onerror="this.parentElement.classList.add('ph')" />
+        </div>
+        <div class="onoff-centre">
+            <p class="onoff-eyebrow">Zac McAnally &nbsp;—&nbsp; 2026</p>
+            <div class="onoff-headings">
+                <div class="onoff-col onoff-col--left">
+                    <div class="onoff-title-wrap">
+                        <span class="onoff-over">Who am I?</span>
+                        <h2 class="onoff-h2">
+                            <span class="onoff-top">Short</span>
+                            <span class="onoff-bottom">Bio</span>
+                        </h2>
+                    </div>
+                    <p class="onoff-desc">Gold Coast entrepreneur. MTB Champion. DJ. Agency founder. AI builder. The
+                        vehicle changes — the skillset doesn't.</p>
+                    <a href="#about-expanded" class="onoff-arrow-btn" id="bioPanelBtn">
+                        <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="44" height="44" rx="4" fill="var(--red)" />
+                            <path d="M14 22h16M25 16l6 6-6 6" stroke="#fff" stroke-width="1.8" stroke-linecap="round" />
+                        </svg>
+                    </a>
+                </div>
+                <div class="onoff-divider"></div>
+                <div class="onoff-col onoff-col--right">
+                    <div class="onoff-title-wrap">
+                        <span class="onoff-over onoff-over--gold">I build.</span>
+                        <h2 class="onoff-h2">
+                            <span class="onoff-top">Mani-</span>
+                            <span class="onoff-bottom">festo</span>
+                        </h2>
+                    </div>
+                    <p class="onoff-desc">The philosophy that drives every company, every client, every system. Not a
+                        strategy deck. A machine — built to perform.</p>
+                    <a href="#manifesto-expanded" class="onoff-arrow-btn" id="manifestoPanelBtn">
+                        <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="44" height="44" rx="4" fill="var(--gold)" />
+                            <path d="M14 22h16M25 16l6 6-6 6" stroke="#0A0A0A" stroke-width="1.8"
+                                stroke-linecap="round" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="onoff-img onoff-img--right">
+            <img src="/bio-right.png" alt="Zac McAnally — Manifesto" loading="lazy"
+                onerror="this.parentElement.classList.add('ph')" />
+        </div>
+    </section>
+
+    <!-- BIO OVERLAY -->
+    <div class="upcoming-overlay" id="bioOverlay">
+        <div class="upcoming-overlay-top">
+            <div>
+                <p class="upcoming-overlay-label">Short Bio</p>
+                <a href="/" class="logo" style="color:#C8102E;text-transform:none;">ZAC<br>McAnally</a>
+            </div>
+            <button class="upcoming-overlay-close" id="bioOverlayClose">✕</button>
+        </div>
+        <div class="upcoming">
+            <div class="expand-panel-inner" style="max-width:900px;margin:0 auto;">
+                <div class="expand-timeline">
+                    <div class="etl-item"><span class="etl-val">MTB</span><span class="etl-key">Champion</span></div>
+                    <span class="etl-sep">→</span>
+                    <div class="etl-item"><span class="etl-val">DJ</span><span class="etl-key">Career</span></div>
+                    <span class="etl-sep">→</span>
+                    <div class="etl-item"><span class="etl-val">Agency</span><span class="etl-key">Founder</span></div>
+                    <span class="etl-sep">→</span>
+                    <div class="etl-item"><span class="etl-val">AI</span><span class="etl-key">Builder</span></div>
+                </div>
+                <div class="expand-grid">
+                    <div class="expand-headshot">
+                        <img src="/headshot.png" alt="Zac McAnally" loading="lazy"
+                            onerror="this.parentElement.classList.add('ph')" />
+                    </div>
+                    <div class="expand-copy">
+                        <p><strong>Zac McAnally</strong> is a Gold Coast-based entrepreneur who builds, scales, and
+                            operates businesses across digital marketing, AI, media, and talent.</p>
+                        <p>Before boardrooms, Zac was an Australian Downhill Mountain Bike Champion and runner-up in the
+                            Indonesian Yamaha GP Series. He transitioned from professional athletics into an
+                            international DJ career — charting in Asia, building a media personality profile, and
+                            managing large-scale events and teams across multiple countries.</p>
+                        <p>That same intensity now drives a portfolio of companies engineered to help businesses grow.
+                            As the founder of <strong>Veblen Group</strong>, he leads a full-service digital marketing
+                            agency built for trade businesses doing $1M+. Through <strong>Synapsis One</strong>, he is
+                            building <strong>EverSense.ai</strong> — an AI-powered SaaS platform — alongside
+                            <strong>BusinessAutomations.ai</strong>. He also oversees <strong>Business News
+                                Australia</strong> as a media asset and <strong>TalentPort</strong> as a talent
+                            placement operation.
+                        </p>
+                        <p class="expand-edge"><strong>Zac's edge is simple: he has scaled things his entire life — race
+                                results, audiences, revenue, teams. The vehicle changes. The skillset doesn't.</strong>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MANIFESTO OVERLAY -->
+    <div class="upcoming-overlay" id="manifestoOverlay">
+        <div class="upcoming-overlay-top">
+            <div>
+                <p class="upcoming-overlay-label">Philosophy & Manifesto</p>
+                <a href="/" class="logo" style="color:#C9A84C;text-transform:none;">ZAC<br>McAnally</a>
+            </div>
+            <button class="upcoming-overlay-close" id="manifestoOverlayClose">✕</button>
+        </div>
+        <div class="upcoming">
+            <div class="expand-panel-inner" style="max-width:900px;margin:0 auto;">
+                <div class="expand-manifesto">
+                    <div class="expand-manifesto-statement">
+                        <p class="ems-line ems-line--red">I don't consult.</p>
+                        <p class="ems-line ems-line--outline">I build.</p>
+                    </div>
+                    <div class="expand-manifesto-body">
+                        <p class="mb-para mb-para--visible">Every business I touch gets the same thing: a system that
+                            scales. Not a strategy deck that collects dust. Not a workshop that feels productive but
+                            changes nothing. A machine — engineered, tested, and running.</p>
+                        <p class="mb-para mb-para--visible">I've competed at the top of professional sport. I've built
+                            audiences across continents. I've managed multimillion-dollar budgets and teams of dozens.
+                            The common thread is execution under pressure — and an obsession with making things work,
+                            not just making them look good.</p>
+                        <p class="mb-para mb-para--visible">If you're here, you're probably deciding whether to trust me
+                            with your brand, your growth, or your next move. Good. You should be critical. I am.</p>
+                        <p class="mb-para mb-para--visible mb-para--close">The businesses I build are the proof. The
+                            results my clients get are the evidence. And the fact that I'm still in the arena —
+                            building, operating, shipping — every single day — is the only credential that matters.</p>
+                    </div>
+                    <div class="manifesto-sig">
+                        <img src="/signature.png" alt="Signature" onerror="this.style.display='none'" />
+                        <span>Zac McAnally</span>
+                    </div>
+                    <a href="#booking" class="cta-btn cta-btn--red manifesto-cta" id="manifestoOverlayBookBtn">
+                        Work With Zac
+                        <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PORTFOLIO ECOSYSTEM -->
+    <section class="hof" id="work">
+        <div class="hof-header">
+            <div class="hof-title">
+                <h2 class="hof-h2">The</h2>
+                <h2 class="hof-h2">Portfolio</h2>
+                <h2 class="hof-h2 hof-h2--highlight">Ecosystem</h2>
+            </div>
+            <div class="hof-desc">
+                <p>Six companies built, operated, and scaled across digital marketing, AI, media, and talent. Each one
+                    engineered to grow.</p>
+            </div>
+        </div>
+        <div class="hof-grid">
+
+            <!-- CROWN - 5504 -->
+            <div class="hof-card">
+                <div class="hof-card-inner">
+                    <div class="hof-card-base">
+                        <img src="/client-vids/CROWN - 5504.gif" alt="Crown 5504" />
+                    </div>
+                    <div class="hof-card-hover">
+                        <img src="/client-hover/CROWN-5504-hover.png" alt="Crown 5504 Hover" />
+                    </div>
+                    <div class="hof-card-footer">
+                        <div class="hof-card-tab"></div>
+                        <span class="hof-card-name">Crown</span>
+                        <span class="hof-card-year">5504</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CROWN - MERRIMAC -->
+            <div class="hof-card">
+                <div class="hof-card-inner">
+                    <div class="hof-card-base">
+                        <img src="/client-vids/CROWN - MERRIMAC.gif" alt="Crown Merrimac" />
+                    </div>
+                    <div class="hof-card-hover">
+                        <img src="/client-hover/CROWN-MERRIMAC-hover.png" alt="Crown Merrimac Hover" />
+                    </div>
+                    <div class="hof-card-footer">
+                        <div class="hof-card-tab"></div>
+                        <span class="hof-card-name">Crown</span>
+                        <span class="hof-card-year">Merrimac</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CROWN - VUE -->
+            <div class="hof-card">
+                <div class="hof-card-inner">
+                    <div class="hof-card-base">
+                        <img src="/client-vids/CROWN - VUE.gif" alt="Crown Vue" />
+                    </div>
+                    <div class="hof-card-hover">
+                        <img src="/client-hover/CROWN-VUE-hover.png" alt="Crown Vue Hover" />
+                    </div>
+                    <div class="hof-card-footer">
+                        <div class="hof-card-tab"></div>
+                        <span class="hof-card-name">Crown</span>
+                        <span class="hof-card-year">Vue</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FLECK -->
+            <div class="hof-card">
+                <div class="hof-card-inner">
+                    <div class="hof-card-base">
+                        <img src="/client-vids/FLECK.gif" alt="Fleck" />
+                    </div>
+                    <div class="hof-card-hover">
+                        <img src="/client-hover/FLECK-hover.png" alt="Fleck Hover" />
+                    </div>
+                    <div class="hof-card-footer">
+                        <div class="hof-card-tab"></div>
+                        <span class="hof-card-name">Fleck</span>
+                        <span class="hof-card-year">Campaign</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- HNKN -->
+            <div class="hof-card">
+                <div class="hof-card-inner">
+                    <div class="hof-card-base">
+                        <img src="/client-vids/HNKN.gif" alt="HNKN" />
+                    </div>
+                    <div class="hof-card-hover">
+                        <img src="/client-hover/HNKN-hover.png" alt="HNKN Hover" />
+                    </div>
+                    <div class="hof-card-footer">
+                        <div class="hof-card-tab"></div>
+                        <span class="hof-card-name">HNKN</span>
+                        <span class="hof-card-year">Campaign</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LCMB - 10K JOB -->
+            <div class="hof-card">
+                <div class="hof-card-inner">
+                    <div class="hof-card-base">
+                        <img src="/client-vids/LCMB - 10K JOB.gif" alt="LCMB 10K Job" />
+                    </div>
+                    <div class="hof-card-hover">
+                        <img src="/client-hover/LCMB-10K-hover.png" alt="LCMB 10K Hover" />
+                    </div>
+                    <div class="hof-card-footer">
+                        <div class="hof-card-tab"></div>
+                        <span class="hof-card-name">LCMB</span>
+                        <span class="hof-card-year">10K Job</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LCMB - 400 REVIEWS -->
+            <div class="hof-card">
+                <div class="hof-card-inner">
+                    <div class="hof-card-base">
+                        <img src="/client-vids/LCMB - 400 REVIEWS.gif" alt="LCMB 400 Reviews" />
+                    </div>
+                    <div class="hof-card-hover">
+                        <img src="/client-hover/LCMB-400-hover.png" alt="LCMB 400 Reviews Hover" />
+                    </div>
+                    <div class="hof-card-footer">
+                        <div class="hof-card-tab"></div>
+                        <span class="hof-card-name">LCMB</span>
+                        <span class="hof-card-year">400 Reviews</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LIVIN -->
+            <div class="hof-card">
+                <div class="hof-card-inner">
+                    <div class="hof-card-base">
+                        <img src="/client-vids/LIVIN.gif" alt="Livin" />
+                    </div>
+                    <div class="hof-card-hover">
+                        <img src="/client-hover/LIVIN-hover.png" alt="Livin Hover" />
+                    </div>
+                    <div class="hof-card-footer">
+                        <div class="hof-card-tab"></div>
+                        <span class="hof-card-name">Livin</span>
+                        <span class="hof-card-year">Campaign</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LUKEFINK -->
+            <div class="hof-card">
+                <div class="hof-card-inner">
+                    <div class="hof-card-base">
+                        <img src="/client-vids/LUKEFINK.gif" alt="Luke Fink" />
+                    </div>
+                    <div class="hof-card-hover">
+                        <img src="/client-hover/LUKEFINK-hover.png" alt="Luke Fink Hover" />
+                    </div>
+                    <div class="hof-card-footer">
+                        <div class="hof-card-tab"></div>
+                        <span class="hof-card-name">Luke Fink</span>
+                        <span class="hof-card-year">Campaign</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NT - BUILDERS -->
+            <div class="hof-card">
+                <div class="hof-card-inner">
+                    <div class="hof-card-base">
+                        <img src="/client-vids/NT - BUILDERS.gif" alt="NT Builders" />
+                    </div>
+                    <div class="hof-card-hover">
+                        <img src="/client-hover/NT-BUILDERS-hover.png" alt="NT Builders Hover" />
+                    </div>
+                    <div class="hof-card-footer">
+                        <div class="hof-card-tab"></div>
+                        <span class="hof-card-name">NT</span>
+                        <span class="hof-card-year">Builders</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NT - TRADESMAN -->
+            <div class="hof-card">
+                <div class="hof-card-inner">
+                    <div class="hof-card-base">
+                        <img src="/client-vids/NT - TRADESMAN.gif" alt="NT Tradesman" />
+                    </div>
+                    <div class="hof-card-hover">
+                        <img src="/client-hover/NT-TRADESMAN-hover.png" alt="NT Tradesman Hover" />
+                    </div>
+                    <div class="hof-card-footer">
+                        <div class="hof-card-tab"></div>
+                        <span class="hof-card-name">NT</span>
+                        <span class="hof-card-year">Tradesman</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Spare slot — coming soon -->
+            <div class="hof-card hof-card--coming-soon">
+                <div class="hof-card-inner">
+                    <div class="hof-card-base">
+                        <div class="hof-coming-soon">
+                            <span class="hof-coming-label">Coming Soon</span>
+                            <span class="hof-coming-sub">In Development</span>
+                        </div>
+                    </div>
+                    <div class="hof-card-footer">
+                        <div class="hof-card-tab"></div>
+                        <span class="hof-card-name">New Work</span>
+                        <span class="hof-card-year">2026</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="hof-cta">
+            <a href="#booking" class="hof-cta-btn" id="hofBookBtn">
+                Book a Strategy Call
+                <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- VENTURES & PARTNERS -->
+    <section class="partners" id="ventures">
+        <div class="partners-sig-bg" aria-hidden="true">
+            <img src="/signature.png" alt="" class="partners-sig-svg" />
+        </div>
+        <div class="partners-left">
+            <span class="partners-eyebrow">The Ecosystem</span>
+            <h2 class="partners-heading">
+                <span class="ph-line">VENTURES</span>
+                <span class="ph-line ph-line--amp">and</span>
+                <span class="ph-line ph-line--sub">PORTFOLIO</span>
+            </h2>
+        </div>
+        <div class="partners-right">
+            <p class="partners-desc">Zac operates across six companies spanning digital marketing, AI, media, and talent
+                — each engineered to scale, not to impress.</p>
+            <a href="#work" class="partners-view-btn">View Portfolio ↑</a>
+        </div>
+        <div class="partners-marquee-wrap">
+            <div class="partners-marquee-track" id="partnersTrack">
+                <div class="partners-marquee-inner">
+                    <img src="/client-logos/2.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/3.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/5.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/7.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/10.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/11.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/12.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/13.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/15.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/16.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/17.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/18.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/19.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/2.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/3.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/5.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/7.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/10.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/11.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/12.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/13.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/15.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/16.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/17.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/18.svg" alt="Client" class="pml-logo" />
+                    <img src="/client-logos/19.svg" alt="Client" class="pml-logo" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOCIALS SECTION -->
+    <section class="socials-fan" id="socials">
+        <h2 class="socials-fan-title">
+            <span class="sfan-top">Be in the Loop,</span>
+            <span class="sfan-bottom">Connect with Me</span>
+        </h2>
+        <div class="sfan-cards">
+            <div class="sfan-card sfan-card--1"><img src="/social-img-1.png" alt="Social 1" loading="lazy"
+                    onerror="this.parentElement.classList.add('ph')" /></div>
+            <div class="sfan-card sfan-card--2"><img src="/social-img-2.png" alt="Social 2" loading="lazy"
+                    onerror="this.parentElement.classList.add('ph')" /></div>
+            <div class="sfan-card sfan-card--3"><img src="/social-img-3.png" alt="Social 3" loading="lazy"
+                    onerror="this.parentElement.classList.add('ph')" /></div>
+            <div class="sfan-card sfan-card--4"><img src="/social-img-4.png" alt="Social 4" loading="lazy"
+                    onerror="this.parentElement.classList.add('ph')" /></div>
+            <div class="sfan-card sfan-card--5"><img src="/social-img-5.png" alt="Social 5" loading="lazy"
+                    onerror="this.parentElement.classList.add('ph')" /></div>
+        </div>
+        <p class="sfan-sub">Follow Zac on social media</p>
+        <div class="sfan-links">
+            <a href="https://linkedin.com/in/zacmcanally" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://instagram.com/zacmcanally" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://facebook.com/zacmcanally" target="_blank" rel="noopener">Facebook</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer" id="contact">
+        <div class="footer-bg-glow"></div>
+        <div class="footer-card">
+            <div class="footer-sig" aria-hidden="true"
+                style="width:160px;margin:2rem auto 0;display:block;text-align:center;">
+                <img src="/signature.png" alt="Zac McAnally Signature" style="width:100%;display:block;" />
+            </div>
+            <div class="footer-tagline-block">
+                <h2 class="footer-tagline">
+                    <span class="ftl-row"><span class="ftl-bold">ALWAYS</span><span
+                            class="ftl-serif">BUILDING</span></span>
+                    <span class="ftl-row"><span class="ftl-bold">THE</span><span class="ftl-serif">BRAND.</span></span>
+                </h2>
+            </div>
+            <div class="footer-mid">
+                <div class="footer-marquee-wrap"
+                    style="position:absolute;left:0;right:0;top:70%;transform:translateY(-50%);z-index:0;">
+                    <div class="footer-marquee-inner">
+                        <img src="/client-logos/2.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/3.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/5.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/7.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/10.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/11.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/12.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/13.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/15.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/16.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/17.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/18.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/19.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/2.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/3.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/5.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/7.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/10.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/11.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/12.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/13.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/15.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/16.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/17.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/18.svg" alt="Client" class="pml-logo" />
+                        <img src="/client-logos/19.svg" alt="Client" class="pml-logo" />
+                    </div>
+                </div>
+                <div class="footer-socials-col" style="align-items:flex-start;">
+                    <p class="footer-nav-label">Pages</p>
+                    <div class="footer-socials-links" style="align-items:flex-start;">
+                        <a href="/" class="footer-page-link">Home</a>
+                        <a href="#about" class="footer-page-link">About</a>
+                        <a href="#work" class="footer-page-link">Portfolio</a>
+                        <a href="#booking" class="footer-page-link" id="footerBookBtn">Book a Call</a>
+                        <a href="#contact" class="footer-page-link">Contact</a>
+                    </div>
+                </div>
+                <div class="footer-hero-img">
+                    <img src="/footer-hero.png" alt="Zac McAnally" loading="lazy"
+                        onerror="this.parentElement.classList.add('ph')" />
+                    <div class="footer-hero-ph-label">Hanif to supply<br>footer portrait</div>
+                </div>
+                <div class="footer-socials-col">
+                    <p class="footer-nav-label">Follow On</p>
+                    <div class="footer-socials-links">
+                        <a href="https://linkedin.com/in/zacmcanally" target="_blank" rel="noopener">LinkedIn</a>
+                        <a href="https://instagram.com/zacmcanally" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://facebook.com/zacmcanally" target="_blank" rel="noopener">Facebook</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-logos-row">
+                <span class="flogo">Veblen Group</span><span class="flogo-sep">·</span>
+                <span class="flogo">TalentPort</span><span class="flogo-sep">·</span>
+                <span class="flogo">BusinessAutomations.ai</span><span class="flogo-sep">·</span>
+                <span class="flogo">EverSense.ai</span><span class="flogo-sep">·</span>
+                <span class="flogo">Business News Australia</span><span class="flogo-sep">·</span>
+                <span class="flogo">Optum Wellbeing</span>
+            </div>
+            <div class="footer-enquiry-row">
+                <a href="mailto:zac@veblengroup.com.au" class="footer-enquiry-cta" id="footerEnquiryBtn">Business
+                    Enquiries ↗</a>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2026 Zac McAnally. All rights reserved.</p>
+                <p class="footer-bottom-tag">Always Building.</p>
+                <div class="footer-legal">
+                    <a href="/legal/privacy-policy">Privacy Policy</a>
+                    <a href="/legal/terms">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- HERO -->
+    <div class="hero-zoom-wrap" id="heroZoomWrap">
+        <section class="hero">
+            <canvas></canvas>
+            <div class="hero-ui" id="heroUi">
+                <div class="hero-monogram"><span>ZM</span></div>
+                <div class="hero-bottom-left">
+                    <a href="#booking" class="hero-next-card" id="nextProjectBtn">
+                        <p class="hero-next-label">Book a Call</p>
+                        <div class="hero-next-icon">
+                            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="20" cy="20" r="14" stroke="currentColor" stroke-width="1.5" />
+                                <rect x="14" y="17" width="12" height="10" rx="1.5" stroke="currentColor"
+                                    stroke-width="1.5" />
+                                <path d="M14 21h12" stroke="currentColor" stroke-width="1.5" />
+                                <path d="M17 14v3M23 14v3" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <p class="hero-next-name">Strategy</p>
+                        <p class="hero-next-sub">30 Min</p>
+                    </a>
+                    <a href="#about" class="hero-badge">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="badge-icon">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.2" />
+                            <path d="M8 12l2.5 2.5L16 9" stroke="currentColor" stroke-width="1.2"
+                                stroke-linecap="round" />
+                        </svg>
+                        <p>Founder · Operator</p>
+                    </a>
+                </div>
+                <div class="hero-footer">
+                    <p>I scale brands. That's what I do.</p>
+                    <p>Zac McAnally — 2026</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script type="module" src="script.js"></script>
+
+    <!-- WAVE BACKGROUND -->
+    <script>
+        (function () {
+            const wc = document.getElementById('waveCanvas');
+            const ctx = wc.getContext('2d');
+            let W, H, t = 0;
+            function resize() { W = wc.width = window.innerWidth; H = wc.height = window.innerHeight; }
+            window.addEventListener('resize', resize);
+            resize();
+            const waves = [
+                { amp: 60, freq: 0.008, speed: 0.004, y: 0.20 },
+                { amp: 80, freq: 0.006, speed: 0.003, y: 0.38 },
+                { amp: 50, freq: 0.010, speed: 0.005, y: 0.55 },
+                { amp: 90, freq: 0.005, speed: 0.002, y: 0.70 },
+                { amp: 40, freq: 0.012, speed: 0.006, y: 0.85 },
+            ];
+            function draw() {
+                ctx.clearRect(0, 0, W, H);
+                waves.forEach(w => {
+                    ctx.beginPath();
+                    ctx.moveTo(0, H * w.y);
+                    for (let x = 0; x <= W; x += 4) {
+                        const y = H * w.y + Math.sin(x * w.freq + t * w.speed * 1000) * w.amp;
+                        ctx.lineTo(x, y);
+                    }
+                    ctx.strokeStyle = 'rgba(255,255,255,0.1)';
+                    ctx.lineWidth = 1;
+                    ctx.stroke();
+                });
+                t += 0.016;
+                requestAnimationFrame(draw);
+            }
+            draw();
+        })();
+    </script>
+
+    <script>
+        document.querySelectorAll('img[loading="lazy"]').forEach(img => {
+            if (img.complete) img.classList.add('loaded');
+            else img.addEventListener('load', () => img.classList.add('loaded'));
+        });
+
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: 'pageview', page: window.location.pathname });
+
+        const menuBtn = document.getElementById('menuBtn');
+        const overlay = document.getElementById('navOverlay');
+        const closeBtn = document.getElementById('overlayClose');
+        menuBtn.addEventListener('click', () => overlay.classList.add('open'));
+        closeBtn.addEventListener('click', () => overlay.classList.remove('open'));
+
+        const upcomingOverlay = document.getElementById('upcomingOverlay');
+        const upcomingClose = document.getElementById('upcomingClose');
+
+        function openBooking(e) {
+            e.preventDefault();
+            overlay.classList.remove('open');
+            upcomingOverlay.classList.add('open');
+        }
+
+        document.getElementById('nextProjectBtn').addEventListener('click', openBooking);
+        document.getElementById('hofBookBtn').addEventListener('click', openBooking);
+        document.getElementById('navBookBtn').addEventListener('click', openBooking);
+        document.getElementById('overlayBookBtn').addEventListener('click', openBooking);
+
+        const footerBookBtn = document.getElementById('footerBookBtn');
+        if (footerBookBtn) footerBookBtn.addEventListener('click', openBooking);
+        upcomingClose.addEventListener('click', () => upcomingOverlay.classList.remove('open'));
+
+        const revealLines = document.querySelectorAll('.bio-reveal-line');
+        const lineObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const idx = Array.from(revealLines).indexOf(entry.target);
+                    setTimeout(() => entry.target.classList.add('revealed'), idx * 120);
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+        revealLines.forEach(l => lineObserver.observe(l));
+
+        const heroWrap = document.getElementById('heroZoomWrap');
+        const heroUi = document.getElementById('heroUi');
+        const bioLabel = document.getElementById('bioLabel');
+        const bioSignature = document.getElementById('bioSignature');
+        const canvas = document.querySelector('.hero canvas');
+
+        window.addEventListener('scroll', () => {
+            const scrollY = window.scrollY;
+            const windowH = window.innerHeight;
+            const p1 = Math.max(0, Math.min(1, scrollY / windowH));
+            const scrollPastZoom = Math.max(0, scrollY - windowH);
+            const fadeOut = Math.min(1, scrollPastZoom / (windowH * 0.15));
+            heroWrap.style.opacity = 1 - fadeOut;
+            heroWrap.style.visibility = fadeOut >= 1 ? 'hidden' : 'visible';
+            heroWrap.style.transform = `scale(${1 - p1 * 0.58})`;
+            heroWrap.style.borderRadius = `${p1 * 14}px`;
+            heroUi.style.opacity = Math.max(0, 1 - p1 * 4);
+            canvas.style.filter = `grayscale(${Math.min(100, p1 * 200)}%)`;
+            bioLabel.style.opacity = Math.max(0, (p1 - 0.35) / 0.3);
+            bioSignature.style.opacity = Math.max(0, (p1 - 0.5) / 0.35);
+        });
+
+        (function () {
+            const track = document.getElementById('photoTrack');
+            const hint = document.getElementById('photoHint');
+            const section = document.getElementById('gallery');
+            if (!track) return;
+            window.addEventListener('wheel', e => {
+                const rect = section.getBoundingClientRect();
+                const inView = rect.top < window.innerHeight && rect.bottom > 0;
+                const hasMore = track.scrollLeft < track.scrollWidth - track.clientWidth;
+                const atStart = track.scrollLeft <= 0;
+                if (inView && ((e.deltaY > 0 && hasMore) || (e.deltaY < 0 && !atStart))) {
+                    e.preventDefault();
+                    track.scrollLeft += e.deltaY * 1.2;
+                    if (hint) hint.style.opacity = '0';
+                }
+            }, { passive: false });
+            let touchStartX = 0, touchScrollLeft = 0;
+            track.addEventListener('touchstart', e => { touchStartX = e.touches[0].pageX; touchScrollLeft = track.scrollLeft; }, { passive: true });
+            track.addEventListener('touchmove', e => { track.scrollLeft = touchScrollLeft + (touchStartX - e.touches[0].pageX); }, { passive: true });
+            track.addEventListener('scroll', () => { if (hint) hint.style.opacity = '0'; }, { once: true });
+        })();
+
+        const slbBlocks = document.querySelectorAll('.section-link-block');
+        const slbObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('slb-visible'); });
+        }, { threshold: 0.15 });
+        slbBlocks.forEach(b => slbObserver.observe(b));
+
+        const bioOverlay = document.getElementById('bioOverlay');
+        document.getElementById('bioPanelBtn').addEventListener('click', e => {
+            e.preventDefault();
+            bioOverlay.classList.add('open');
+        });
+        document.getElementById('bioOverlayClose').addEventListener('click', () => bioOverlay.classList.remove('open'));
+
+        const manifestoOverlay = document.getElementById('manifestoOverlay');
+        document.getElementById('manifestoPanelBtn').addEventListener('click', e => {
+            e.preventDefault();
+            manifestoOverlay.classList.add('open');
+        });
+        document.getElementById('manifestoOverlayClose').addEventListener('click', () => manifestoOverlay.classList.remove('open'));
+        document.getElementById('manifestoOverlayBookBtn').addEventListener('click', e => {
+            manifestoOverlay.classList.remove('open');
+            openBooking(e);
+        });
+
+        const mbParas = document.querySelectorAll('.mb-para');
+        const paraObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const idx = Array.from(mbParas).indexOf(entry.target);
+                    setTimeout(() => entry.target.classList.add('mb-para--visible'), idx * 100);
+                }
+            });
+        }, { threshold: 0.15 });
+        mbParas.forEach(p => paraObserver.observe(p));
+
+        const leftCol = document.querySelector('.onoff-col--left');
+        const rightCol = document.querySelector('.onoff-col--right');
+        const leftImg = document.querySelector('.onoff-img--left img');
+        const rightImg = document.querySelector('.onoff-img--right img');
+
+        if (leftCol && leftImg) {
+            leftCol.addEventListener('mouseenter', () => { leftImg.style.transform = 'translateX(0)'; leftImg.style.opacity = '1'; });
+            leftCol.addEventListener('mouseleave', () => { leftImg.style.transform = 'translateX(-30px)'; leftImg.style.opacity = '0.6'; });
+        }
+        if (rightCol && rightImg) {
+            rightCol.addEventListener('mouseenter', () => { rightImg.style.transform = 'translateX(0)'; rightImg.style.opacity = '1'; });
+            rightCol.addEventListener('mouseleave', () => { rightImg.style.transform = 'translateX(30px)'; rightImg.style.opacity = '0.6'; });
+        }
+    </script>
+
+</body>
+
+</html>
